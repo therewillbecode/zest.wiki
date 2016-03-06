@@ -5,19 +5,13 @@ Zest is an Airbnb Data Visualiser. Has data on availability of rooms in your are
 CasperJS must be installed globally and be added to PATH
 
 Roadmap
-Data Extraction - CasperJS, PhantomJS, SpookyJS, Node, Async, JSON, AJAX
+Data Extraction - CasperJS, PhantomJS, Node, Async, JSON, AJAX
 Data Cleaning - Python, Numpy, Pandas
-Front End Visualisation - JS, AngularJS, D3, HTML5, CSS, LESS,
-Unit Testing - jasmine, chai
+Front End Visualisation - JS,  D3, HTML5, CSS, LESS,
+Unit Testing - jasmine
 Mongodb
 
 To Do
-watch casperjs https://www.youtube.com/watch?v=fymakNTwWmk https://www.youtube.com/watch?v=Kefil5tCL9o https://www.youtube.com/watch?v=tSWSOhNXBxc
 
-read to used automated test running and have html page set up to view test results https://scotch.io/tutorials/automate-your-tasks-easily-with-gulp-js https://www.youtube.com/watch?v=LmdT2zhFmn4&list=PLv1YUP7gO_viROuRcGsDCNM-FUVgMYb_G
-
-figure out best boiler plate set up for mean and watch tutorial on this (mean tut)
-
-make html runnerto view tests and find out how to run mocha test individually
-Rewrite casperjs script and use spooky to make callable from Node
-stores dates that rooms are available
+react - dom appended automatically when new property found that is available or existing one is on the market for given dates
+airbnb gems - rooms that are rented a lot and have 5 star ratings

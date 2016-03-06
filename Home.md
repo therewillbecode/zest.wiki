@@ -1,13 +1,19 @@
 Welcome to the zest wiki!
 
-Zest is an Airbnb Data Visualiser. Has data on availability of rooms in your area across certain days so you know what nights to make your room more or less expensive.
+Zest is an Airbnb Data Visualiser. 
+
+Whilst Airbnb has been scraped before and open sourced scraping libraries exist (see hamelsmu.github.io and http://insideairbnb.com/ ) site that already allows you to download airbnb data for a few selected major cities.
+
+There is yet to be an open sourced app that scrapes and visualises the data in real time for all locations.
+
+* Uses only publicly available data from airbnb.co.uk
 
 CasperJS must be installed globally and be added to PATH
 
 Roadmap
 Data Extraction - CasperJS, PhantomJS, Node, Async, JSON, AJAX
 Data Cleaning - Python, Numpy, Pandas
-Front End Visualisation - JS,  D3, HTML5, CSS, LESS,
+Front End Visualisation - JS,  D3, HTML5, CSS, LESS, React
 Unit Testing - jasmine
 Mongodb
 

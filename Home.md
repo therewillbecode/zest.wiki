@@ -1,3 +1,8 @@
+
+use house price data to make inferences on most profitable areas for air bnb businesses?
+
+machine learning algos for inference and presentation in d3
+
 Welcome to the zest wiki!
 
 Zest is an Airbnb Data Visualiser. 
